@@ -1,0 +1,261 @@
+
+:root {
+    --primary-color: #142638;
+    --secondary-color: #D6A344;
+    --background-color: #F5F7FA;
+    --text-color: #263238;
+    --white-color: #FFFFFF;
+    --border-color: #D9E0E7;
+
+    --heading-font: "Montserrat", sans-serif;
+    --body-font: "Roboto", sans-serif;
+}
+
+/* 
+   General styles
+ */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--body-font);
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--heading-font);
+}
+
+h2,
+h3 {
+    color: var(--primary-color);
+}
+
+p {
+    margin-top: 0;
+}
+
+/* 
+   Header
+*/
+header {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 2rem 1rem;
+    text-align: center;
+    border-bottom: 6px solid var(--secondary-color);
+}
+
+header h1 {
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+}
+
+header p {
+    margin-bottom: 0.4rem;
+}
+
+/* 
+   Navigation
+*/
+nav {
+    background-color: var(--white-color);
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+nav a {
+    display: inline-block;
+    color: var(--primary-color);
+    font-weight: 700;
+    text-decoration: none;
+    margin: 0 0.75rem;
+    padding: 0.3rem;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #8A5B10;
+    text-decoration: underline;
+}
+
+/* 
+   Main content
+*/
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    background-color: var(--white-color);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    border-left: 5px solid var(--secondary-color);
+    box-shadow: 0 2px 8px rgba(20, 38, 56, 0.08);
+}
+
+section h2 {
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+section h3 {
+    margin-top: 1rem;
+}
+
+/* Scenarios
+ */
+.scenario-list li {
+    margin-bottom: 0.75rem;
+}
+
+/* 
+   Color scheme
+*/
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.color-card {
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.color-swatch {
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-family: var(--heading-font);
+}
+
+.color-info {
+    padding: 1rem;
+}
+
+.color-info h3 {
+    margin-top: 0;
+}
+
+.primary-swatch {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.secondary-swatch {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.background-swatch {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.text-swatch {
+    background-color: var(--text-color);
+    color: var(--white-color);
+}
+
+/* 
+   Typography
+ */
+.font-example {
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    margin-bottom: 1rem;
+}
+
+.montserrat-example {
+    font-family: var(--heading-font);
+}
+
+.roboto-example {
+    font-family: var(--body-font);
+}
+
+.montserrat-example h2 {
+    font-family: var(--heading-font);
+}
+
+.roboto-example p {
+    font-family: var(--body-font);
+}
+
+/* 
+   Wireframe
+*/
+.wireframe-note {
+    background-color: var(--background-color);
+    border: 2px dashed var(--primary-color);
+    padding: 1.5rem;
+    border-radius: 6px;
+}
+
+.wireframe-note h3 {
+    margin-top: 0;
+}
+
+/* 
+   Footer
+ */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+}
+
+footer p {
+    margin: 0.4rem;
+}
+/*
+   Responsive Design
+*/
+@media screen and (max-width: 600px) {
+    header {
+        padding: 1.5rem 1rem;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav {
+        padding: 0.5rem;
+    }
+
+    nav a {
+        margin: 0.3rem;
+    }
+
+    main {
+        margin: 1rem auto;
+    }
+
+    section {
+        padding: 1rem;
+    }
+
+    .color-grid {
+        grid-template-columns: 1fr;
+    }
+}
