@@ -24,7 +24,7 @@ const places = [
         "name": "Limete Interchange",
         "address": "Limete, Kinshasa, DRC",
         "description": "A famous monument and major road intersection that has become one of Kinshasa's recognizable landmarks.",
-        "image": "images/echangeur.webp",
+        "image": "images/discover/echangeur.webp",
         "category": "Landmark"
     },
     {

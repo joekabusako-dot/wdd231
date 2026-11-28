@@ -1,4 +1,4 @@
-import  places  from "../data/discover.mjs";
+import places from "../data/discover.mjs";
 console.log(places);
 
 
@@ -10,8 +10,17 @@ places.forEach((place) => {
 
     card.innerHTML = `
     <h2>${place.name}</h2>
-    
+
     <figure>
+    <img src="${place.image}" alt="${place.image}" loading = "lazy"
     </figure>
-    `
+
+    <address>${place.address}</address>
+    <p>${place.description}</p>
+
+
+    <button type="button">Learn More</button>
+    `;
+
+    container.appendChild(card);
 })
