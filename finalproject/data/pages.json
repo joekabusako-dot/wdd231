@@ -1,0 +1,204 @@
+{
+    "about": {
+        "values": [
+            {
+                "title": "Professional Integrity",
+                "description": "We value honesty, accountability and transparency in every professional relationship and business decision."
+            },
+            {
+                "title": "Quality",
+                "description": "We aim to deliver solutions that meet defined requirements and demonstrate attention to technical detail."
+            },
+            {
+                "title": "Innovation",
+                "description": "We embrace creative thinking and appropriate technologies to develop practical and forward-looking solutions."
+            },
+            {
+                "title": "Client Focus",
+                "description": "We listen to our clients, understand their objectives and work toward solutions that address their needs."
+            },
+            {
+                "title": "Safety and Responsibility",
+                "description": "We recognize the importance of responsible practices, risk awareness and safety in engineering and construction."
+            },
+            {
+                "title": "Continuous Improvement",
+                "description": "We believe in learning, professional development and continuously improving the way we work."
+            }
+        ]
+    },
+    "services": {
+        "civil": [
+            {
+                "id": "residential-construction",
+                "title": "Residential Construction",
+                "description": "Construction solutions for residential buildings, with attention to functionality, structural requirements and project specifications.",
+                "image": "images/services/residential-construction.webp",
+                "alt": "Residential building construction project",
+                "features": [
+                    "House construction",
+                    "Building extensions",
+                    "Construction planning"
+                ]
+            },
+            {
+                "id": "commercial-construction",
+                "title": "Commercial and Industrial Construction",
+                "description": "Construction support for commercial and industrial facilities designed around operational requirements and technical specifications.",
+                "image": "images/services/commercial-construction.webp",
+                "alt": "Modern commercial construction project",
+                "features": [
+                    "Commercial buildings",
+                    "Industrial facilities",
+                    "Project coordination"
+                ]
+            },
+            {
+                "id": "structural-engineering",
+                "title": "Structural Engineering",
+                "description": "Structural engineering services focused on the analysis, design and technical assessment of building structures.",
+                "image": "images/services/structural-engineering.webp",
+                "alt": "Structural engineering plans and technical drawings",
+                "features": [
+                    "Structural analysis",
+                    "Reinforced concrete design",
+                    "Technical documentation"
+                ]
+            },
+            {
+                "id": "renovation",
+                "title": "Renovation and Rehabilitation",
+                "description": "Building improvement and rehabilitation solutions aimed at enhancing functionality, condition and usability.",
+                "image": "images/services/renovation.webp",
+                "alt": "Building renovation and rehabilitation work",
+                "features": [
+                    "Building renovation",
+                    "Rehabilitation works",
+                    "Interior improvements"
+                ]
+            },
+            {
+                "id": "construction-supervision",
+                "title": "Construction Supervision",
+                "description": "Technical monitoring and coordination of construction activities in accordance with project documents and agreed requirements.",
+                "image": "images/services/construction-supervision.webp",
+                "alt": "Engineer supervising construction activities",
+                "features": [
+                    "Site monitoring",
+                    "Work coordination",
+                    "Quality monitoring"
+                ]
+            },
+            {
+                "id": "quantity-surveying",
+                "title": "Quantity Surveying and Cost Estimation",
+                "description": "Construction quantity assessments and cost estimates to support budgeting, planning and informed project decisions.",
+                "image": "images/services/cost-estimation.webp",
+                "alt": "Construction cost estimation and quantity surveying",
+                "features": [
+                    "Quantity take-offs",
+                    "Bill of quantities",
+                    "Cost estimation"
+                ]
+            },
+            {
+                "id": "project-management",
+                "title": "Construction Project Management",
+                "description": "Planning, coordination and monitoring support to help organize project activities, resources and deadlines.",
+                "image": "images/services/project-management.webp",
+                "alt": "Construction project management meeting",
+                "features": [
+                    "Project planning",
+                    "Schedule monitoring",
+                    "Resource coordination"
+                ]
+            },
+            {
+                "id": "finishing-works",
+                "title": "Building Finishing Works",
+                "description": "Finishing solutions that contribute to the appearance, comfort and functionality of residential and commercial spaces.",
+                "image": "images/services/finishing-works.webp",
+                "alt": "Professional floor tiling and building finishing",
+                "features": [
+                    "Floor and wall tiling",
+                    "Ceiling installation",
+                    "Painting and decoration"
+                ]
+            }
+        ],
+        "software": [
+            {
+                "id": "website-development",
+                "title": "Website Development",
+                "description": "Professional and responsive websites that help businesses establish their online presence and communicate effectively.",
+                "image": "images/services/website-development.webp",
+                "alt": "Professional website development workspace",
+                "features": [
+                    "Business websites",
+                    "Responsive web design",
+                    "Website maintenance"
+                ]
+            },
+            {
+                "id": "web-applications",
+                "title": "Business Web Applications",
+                "description": "Web-based applications designed to support business operations, information management and digital workflows.",
+                "image": "images/services/web-applications.webp",
+                "alt": "Business web application displayed on a computer",
+                "features": [
+                    "Business dashboards",
+                    "Data management systems",
+                    "Workflow solutions"
+                ]
+            },
+            {
+                "id": "custom-software",
+                "title": "Custom Software Development",
+                "description": "Software solutions developed around specific operational requirements, business processes and user needs.",
+                "image": "images/services/custom-software.webp",
+                "alt": "Software developer working on a computer",
+                "features": [
+                    "Custom applications",
+                    "Software functionality",
+                    "Technical solutions"
+                ]
+            },
+            {
+                "id": "digital-transformation",
+                "title": "Digital Transformation",
+                "description": "Digital support to help organizations improve information handling, business processes and technology adoption.",
+                "image": "images/services/digital-transformation.webp",
+                "alt": "Digital transformation and technology workspace",
+                "features": [
+                    "Process digitalization",
+                    "Digital workflows",
+                    "Technology integration"
+                ]
+            },
+            {
+                "id": "construction-software",
+                "title": "Construction Management Solutions",
+                "description": "Digital tools and software concepts designed to support construction estimation, project tracking and technical management.",
+                "image": "images/services/construction-software.webp",
+                "alt": "Construction management software interface",
+                "features": [
+                    "Quantity estimation tools",
+                    "Project tracking",
+                    "Construction data management"
+                ]
+            },
+            {
+                "id": "technical-consulting",
+                "title": "Technical Consulting",
+                "description": "Technology-oriented guidance to help businesses identify appropriate digital solutions for their operational challenges.",
+                "image": "images/services/technical-consulting.webp",
+                "alt": "Technology consultant reviewing technical information",
+                "features": [
+                    "Technical assessment",
+                    "Solution planning",
+                    "Digital strategy support"
+                ]
+            }
+        ]
+    }
+}
