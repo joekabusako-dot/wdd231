@@ -4,57 +4,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home Page - IVITI Construction & Engineering(ICE)</title>
+
+    <title>Home | IVITI Construction & Engineering</title>
+
     <meta name="description"
-        content="The home page for IVITI Construction & Engineering(ICE) company. this is the pathway for you to dive in our company and learn more about the different fields.">
+        content="Discover IVITI Construction & Engineering (ICE), providing civil engineering, construction, project management and software development solutions in the Democratic Republic of Congo and beyond.">
+
     <meta name="author" content="Joe Kabusako Iviti">
 
-    <!--Open graphs-->
-
-    <meta property="og:title" content="IVITI Construction & Engineering(ICE) home page">
-    <meta property="og:description"
-        content="The home page for IVITI Construction & Engineering(ICE) company. this is the pathway for you to dive in our company and learn more about the different fields.">
+    <!-- Open Graph -->
+    <meta property="og:title" content="IVITI Construction & Engineering">
+    <meta property="og:description" content="Engineering, construction and digital innovation for a better future.">
     <meta property="og:image" content="https://joekabusako-dot.github.io/wdd231/images/icelogo.png">
-    <meta property="og:url" content="https://joekabusako-dot.github.io/wdd231/finalproject">
+    <meta property="og:url" content="https://joekabusako-dot.github.io/wdd231/finalproject/index.html">
+    <meta property="og:type" content="website">
 
-    <meta name="description"
-        content="The home page for IVITI Construction & Engineering(ICE) company. this is the pathway for you to dive in our company and learn more about the different fields.">
-    <meta name="author" content="Joe Kabusako Iviti">
-
-
-    <!--Css links-->
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/pages.css">
     <link rel="stylesheet" href="styles/index.css">
 
-
-    <!--Javascript links-->
-    <!--<script src="scripts/navigation.js" defer></script>-->
+    <!-- JavaScript -->
     <script src="scripts/date.js" defer></script>
-
-
+    <script src="scripts/pages.js" defer></script>
 </head>
 
 <body>
 
-    <header class="header-container">
-        <div class="header-content">
+    <!-- HEADER: SAME STRUCTURE AS OTHER PAGES -->
+    <header class="site-header">
 
-            <img src="images/icelogo.png" alt="chamber of commerce logo">
-            <span>IVITI Construction & Engineeering(ICE)</span>
+        <div class="header-container">
 
-            <button id="menu" type="button" aria-label="open navigation menu" aria-expanded="false">☰</button>
+            <a href="index.html" class="logo">
+                <img src="images/icelogo.png" alt="IVITI Construction & Engineering logo">
+                <span>IVITI Construction & Engineering</span>
+            </a>
+
+            <button class="menu-toggle" id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="main-navigation" id="main-navigation">
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="service.html">Our Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+
         </div>
-        <nav class="navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="service.html">Our Services</a></li>
-                <li><a href="about.html">Contact Us</a></li>
-            </ul>
-        </nav>
 
     </header>
+
+
     <main>
-        <!-- Our vision -->
+
+        <!-- OUR VISION -->
         <section class="vision-section" id="vision">
+
             <div class="section-container vision-container">
 
                 <div class="section-image vision-image">
@@ -63,9 +71,12 @@
                 </div>
 
                 <div class="section-content">
+
                     <span class="section-tag">OUR VISION</span>
 
-                    <h2>Building a Better Future Through Engineering and Innovation</h2>
+                    <h2>
+                        Building a Better Future Through Engineering and Innovation
+                    </h2>
 
                     <p>
                         Our vision is to become a leading and trusted engineering,
@@ -92,21 +103,26 @@
                     <a href="about.html" class="section-link">
                         Discover Our Vision &rarr;
                     </a>
+
                 </div>
 
             </div>
+
         </section>
 
 
-        <!-- Our mission-->
-
+        <!-- OUR MISSION -->
         <section class="mission-section" id="mission">
+
             <div class="section-container mission-container">
 
                 <div class="section-content">
+
                     <span class="section-tag">OUR MISSION</span>
 
-                    <h2>Turning Ideas into Reliable and Sustainable Solutions</h2>
+                    <h2>
+                        Turning Ideas into Reliable and Sustainable Solutions
+                    </h2>
 
                     <p>
                         Our mission is to provide integrated engineering,
@@ -123,6 +139,7 @@
                     </p>
 
                     <ul class="mission-list">
+
                         <li>
                             <strong>Quality and Excellence:</strong>
                             Delivering reliable work through sound engineering
@@ -162,11 +179,13 @@
                             Building trust through transparency, accountability,
                             professional conduct and lasting relationships.
                         </li>
+
                     </ul>
 
                     <a href="about.html" class="section-link">
                         Learn More About Us &rarr;
                     </a>
+
                 </div>
 
                 <div class="section-image mission-image">
@@ -175,13 +194,15 @@
                 </div>
 
             </div>
+
         </section>
 
 
-        <!-- OUR MAIN SERVICES SECTION -->
+        <!-- OUR MAIN SERVICES -->
         <section class="services-section" id="services">
 
             <div class="services-header">
+
                 <span class="section-tag">WHAT WE DO</span>
 
                 <h2>Our Main Services</h2>
@@ -191,16 +212,20 @@
                     innovation, ICE provides integrated solutions to support
                     projects at every stage of development.
                 </p>
+
             </div>
+
 
             <div class="services-grid">
 
-                <!--SERVICE 1-->
+                <!-- SERVICE 1 -->
                 <article class="service-card">
+
                     <img src="images/civil-engineering.jpeg" alt="Structural engineering and building design"
                         loading="lazy">
 
                     <div class="service-content">
+
                         <span class="service-number">01</span>
 
                         <h3>Civil Engineering & Structural Design</h3>
@@ -220,19 +245,22 @@
                             <li>Technical assessment of existing structures</li>
                         </ul>
 
-                        <a href="services.html#civil-engineering">
+                        <a href="service.html#civil-engineering">
                             Explore Service &rarr;
                         </a>
+
                     </div>
                 </article>
 
 
-                <!--Service 2-->
+                <!-- SERVICE 2 -->
                 <article class="service-card">
+
                     <img src="images/construction.jpeg" alt="Modern residential and commercial construction"
                         loading="lazy">
 
                     <div class="service-content">
+
                         <span class="service-number">02</span>
 
                         <h3>Building Construction & Renovation</h3>
@@ -252,19 +280,22 @@
                             <li>Finishing and interior improvements</li>
                         </ul>
 
-                        <a href="services.html#construction">
+                        <a href="service.html#construction">
                             Explore Service &rarr;
                         </a>
+
                     </div>
                 </article>
 
 
                 <!-- SERVICE 3 -->
                 <article class="service-card">
+
                     <img src="images/project-management.jpeg"
                         alt="Construction project manager supervising a building site" loading="lazy">
 
                     <div class="service-content">
+
                         <span class="service-number">03</span>
 
                         <h3>Project Management & Construction Supervision</h3>
@@ -284,19 +315,22 @@
                             <li>Contractor and stakeholder coordination</li>
                         </ul>
 
-                        <a href="services.html#project-management">
+                        <a href="service.html#project-management">
                             Explore Service &rarr;
                         </a>
+
                     </div>
                 </article>
 
 
                 <!-- SERVICE 4 -->
                 <article class="service-card">
+
                     <img src="images/cost-estimation.jpeg" alt="Quantity surveyor reviewing construction cost estimates"
                         loading="lazy">
 
                     <div class="service-content">
+
                         <span class="service-number">04</span>
 
                         <h3>Quantity Surveying & Cost Estimation</h3>
@@ -316,19 +350,22 @@
                             <li>Construction quotations and reports</li>
                         </ul>
 
-                        <a href="services.html#quantity-surveying">
+                        <a href="service.html#quantity-surveying">
                             Explore Service &rarr;
                         </a>
+
                     </div>
                 </article>
 
 
                 <!-- SERVICE 5 -->
                 <article class="service-card">
+
                     <img src="images/software-development.jpeg"
                         alt="Software developer working on digital engineering applications" loading="lazy">
 
                     <div class="service-content">
+
                         <span class="service-number">05</span>
 
                         <h3>Digital Engineering & Software Development</h3>
@@ -348,19 +385,22 @@
                             <li>Digital transformation and automation</li>
                         </ul>
 
-                        <a href="services.html#digital-solutions">
+                        <a href="service.html#digital-solutions">
                             Explore Service &rarr;
                         </a>
+
                     </div>
                 </article>
 
 
                 <!-- SERVICE 6 -->
                 <article class="service-card">
+
                     <img src="images/infrastructure.jpeg" alt="African infrastructure and sustainable urban development"
                         loading="lazy">
 
                     <div class="service-content">
+
                         <span class="service-number">06</span>
 
                         <h3>Infrastructure & Sustainable Development</h3>
@@ -380,18 +420,21 @@
                             <li>Infrastructure assessment and rehabilitation</li>
                         </ul>
 
-                        <a href="services.html#infrastructure">
+                        <a href="service.html#infrastructure">
                             Explore Service &rarr;
                         </a>
+
                     </div>
                 </article>
 
             </div>
+
         </section>
 
 
-        <!--Our commitment-->
+        <!-- OUR COMMITMENT -->
         <section class="commitment-section" id="commitment">
+
             <div class="commitment-content">
 
                 <span class="section-tag">OUR COMMITMENT</span>
@@ -411,32 +454,96 @@
                 </a>
 
             </div>
+
         </section>
 
     </main>
 
-    <footer>
-        <div class="social-links">
-            <a href="https://www.facebook.com/share/1EbgESSg8r/" aria-label=""><img src="images/facebook-3-logo.svg"
-                    alt="facebook icon"></a>
-            <a href="https://www.github.com/joekabusako-dot" aria-label=""><img src="images/logo-github.svg"
-                    alt="github  icon"></a>
-            <a href="https://www.linkedin.com/in/joe-kabusako" aria-label=""><img src="images/linkedin-icon-logo.svg"
-                    alt="linkedin icon"></a>
+
+    <!-- FOOTER: SAME STRUCTURE AS OTHER PAGES -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="index.html">
+                    <img src="images/icelogo.png" alt="IVITI Construction & Engineering logo">
+                </a>
+
+                <p>
+                    Engineering, construction and digital innovation
+                    for a better future.
+                </p>
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="service.html">Our Services</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact Information</h3>
+
+                <p>Email: joekabusako@gmail.com</p>
+                <p>WhatsApp: +243890119831</p>
+                <p>Location: Kinshasa, DR Congo</p>
+
+            </div>
+
+
+            <div class="footer-social">
+
+                <h3>Follow Us</h3>
+
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/share/1EbgESSg8r/" aria-label="Facebook">
+                        <img src="images/facebook-3-logo.svg" alt="Facebook">
+                    </a>
+
+                    <a href="https://github.com/joekabusako-dot" aria-label="GitHub">
+                        <img src="images/logo-github.svg" alt="GitHub">
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/joe-kabusako" aria-label="LinkedIn">
+                        <img src="images/linkedin-icon-logo.svg" alt="LinkedIn">
+                    </a>
+
+                </div>
+
+            </div>
 
         </div>
 
-        <div class="datefooter">
 
-            <p>&copy; <span id="currentyear"></span> 👷‍♂️ Joe Kabusako Iviti 👷‍♂️ Congo-Kinshasa. All rights reserved.
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="currentyear"></span>
+                Joe Kabusako Iviti | IVITI Construction & Engineering.
+                All rights reserved.
             </p>
+
             <p id="lastModified"></p>
 
-        </div>
+            <div class="footer-legal">
+                <a href="attributions.html">Attributions</a>
+                <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+                    Video Demonstration
+                </a>
+            </div>
 
-        <div>
-            <p>Email: joekabusako@gmail.com</p>
-            <p>WhatSAPP: +243890119831</p>
         </div>
 
     </footer>

@@ -214,3 +214,27 @@ function displayLoadingError() {
         }
     });
 }
+
+initializeContactForm();
+
+/* Contact form validation */
+
+function initializeContactForm() {
+    const form = document.querySelector("#contact-form");
+    const status = document.querySelector("#form-status");
+
+    if (!form || !status) return;
+
+    form.addEventListener("submit", (event) => {
+        if (!form.checkValidity()) {
+            event.preventDefault();
+            form.reportValidity();
+            return;
+        }
+
+        status.textContent =
+            "Your inquiry is being prepared for submission.";
+
+        status.classList.add("success-message");
+    });
+}
