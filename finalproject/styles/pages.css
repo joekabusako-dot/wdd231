@@ -1,9 +1,6 @@
-/* =========================================
-   IVITI CONSTRUCTION & ENGINEERING
-   Shared About and Services Stylesheet
-========================================= */
 
-/* 1. ROOT VARIABLES */
+
+/* Root variables*/
 
 :root {
     --primary-color: #142638;
@@ -22,7 +19,7 @@
     --transition: 0.3s ease;
 }
 
-/* 2. RESET AND GLOBAL STYLES */
+/* Reset and global styles */
 
 * {
     margin: 0;
