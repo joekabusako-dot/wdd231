@@ -33,7 +33,7 @@
                 "id": "residential-construction",
                 "title": "Residential Construction",
                 "description": "Construction solutions for residential buildings, with attention to functionality, structural requirements and project specifications.",
-                "image": "images/services/residential-construction.webp",
+                "image": "images/services/construction.jpeg",
                 "alt": "Residential building construction project",
                 "features": [
                     "House construction",
@@ -105,7 +105,7 @@
                 "id": "project-management",
                 "title": "Construction Project Management",
                 "description": "Planning, coordination and monitoring support to help organize project activities, resources and deadlines.",
-                "image": "images/services/project-management.webp",
+                "image": "images/services/project-management.jpg",
                 "alt": "Construction project management meeting",
                 "features": [
                     "Project planning",
@@ -179,7 +179,7 @@
                 "id": "construction-software",
                 "title": "Construction Management Solutions",
                 "description": "Digital tools and software concepts designed to support construction estimation, project tracking and technical management.",
-                "image": "images/services/construction-software.jpg",
+                "image": "images/services/construction-software.webp",
                 "alt": "Construction management software interface",
                 "features": [
                     "Quantity estimation tools",
