@@ -131,7 +131,7 @@
                 "id": "website-development",
                 "title": "Website Development",
                 "description": "Professional and responsive websites that help businesses establish their online presence and communicate effectively.",
-                "image": "images/services/website-development.webp",
+                "image": "images/services/website-development.jpg",
                 "alt": "Professional website development workspace",
                 "features": [
                     "Business websites",
@@ -143,7 +143,7 @@
                 "id": "web-applications",
                 "title": "Business Web Applications",
                 "description": "Web-based applications designed to support business operations, information management and digital workflows.",
-                "image": "images/services/web-applications.webp",
+                "image": "images/services/web-applications.jpg",
                 "alt": "Business web application displayed on a computer",
                 "features": [
                     "Business dashboards",
@@ -155,7 +155,7 @@
                 "id": "custom-software",
                 "title": "Custom Software Development",
                 "description": "Software solutions developed around specific operational requirements, business processes and user needs.",
-                "image": "images/services/custom-software.webp",
+                "image": "images/services/custom-software.jpg",
                 "alt": "Software developer working on a computer",
                 "features": [
                     "Custom applications",
@@ -167,7 +167,7 @@
                 "id": "digital-transformation",
                 "title": "Digital Transformation",
                 "description": "Digital support to help organizations improve information handling, business processes and technology adoption.",
-                "image": "images/services/digital-transformation.webp",
+                "image": "images/services/digital-transformation.jpg",
                 "alt": "Digital transformation and technology workspace",
                 "features": [
                     "Process digitalization",
@@ -179,7 +179,7 @@
                 "id": "construction-software",
                 "title": "Construction Management Solutions",
                 "description": "Digital tools and software concepts designed to support construction estimation, project tracking and technical management.",
-                "image": "images/services/construction-software.webp",
+                "image": "images/services/construction-software.jpg",
                 "alt": "Construction management software interface",
                 "features": [
                     "Quantity estimation tools",
@@ -191,7 +191,7 @@
                 "id": "technical-consulting",
                 "title": "Technical Consulting",
                 "description": "Technology-oriented guidance to help businesses identify appropriate digital solutions for their operational challenges.",
-                "image": "images/services/technical-consulting.webp",
+                "image": "images/services/technical-consulting.jpg",
                 "alt": "Technology consultant reviewing technical information",
                 "features": [
                     "Technical assessment",

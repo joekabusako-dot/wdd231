@@ -1,72 +1,53 @@
-/* =========================================
-   IVITI CONSTRUCTION & ENGINEERING
-   Shared About and Services JavaScript
-========================================= */
+/*
+ IVITI CONSTRUCTION & ENGINEERING
+ PAGE-SPECIFIC FUNCTIONALITIES
+ */
 
 const DATA_URL = "data/pages.json";
 
-/* 1. INITIALIZE THE WEBSITE */
-
 document.addEventListener("DOMContentLoaded", () => {
-    initializeNavigation();
     updateFooterYear();
+    updateLastModified();
     loadPageData();
+    initializeContactForm();
 });
 
-/* 2. RESPONSIVE NAVIGATION */
+/* date in the footer  */
 
-function initializeNavigation() {
-    const menuToggle = document.querySelector(".menu-toggle");
-    const navigation = document.querySelector(".main-nav");
+function updateFooterYear() {
+    const currentYear = new Date().getFullYear();
 
-    if (!menuToggle || !navigation) return;
-
-    menuToggle.addEventListener("click", () => {
-        const isExpanded =
-            menuToggle.getAttribute("aria-expanded") === "true";
-
-        menuToggle.setAttribute("aria-expanded", String(!isExpanded));
-        navigation.classList.toggle("open");
-
-        menuToggle.setAttribute(
-            "aria-label",
-            isExpanded ? "Open navigation menu" : "Close navigation menu"
-        );
-    });
-
-    navigation.querySelectorAll("a").forEach(link => {
-        link.addEventListener("click", () => {
-            navigation.classList.remove("open");
-            menuToggle.setAttribute("aria-expanded", "false");
-            menuToggle.setAttribute("aria-label", "Open navigation menu");
-        });
+    document.querySelectorAll(
+        "#currentyear, .current-year"
+    ).forEach((element) => {
+        element.textContent = currentYear;
     });
 }
 
-/* 3. FOOTER YEAR */
+function updateLastModified() {
+    const element = document.querySelector("#lastModified");
 
-function updateFooterYear() {
-    const yearElement = document.querySelector(".current-year");
-
-    if (yearElement) {
-        yearElement.textContent = new Date().getFullYear();
+    if (element) {
+        element.textContent =
+            `Last modified: ${document.lastModified}`;
     }
 }
 
-/* 4. FETCH PAGE DATA */
+/* Load json file data  */
 
 async function loadPageData() {
     const page = document.body.dataset.page;
 
-    if (!page) return;
+    if (!page) {
+        console.warn("Missing data-page attribute.");
+        return;
+    }
 
     try {
         const response = await fetch(DATA_URL);
 
         if (!response.ok) {
-            throw new Error(
-                `Failed to load page data: HTTP ${response.status}`
-            );
+            throw new Error(`HTTP error: ${response.status}`);
         }
 
         const data = await response.json();
@@ -75,166 +56,161 @@ async function loadPageData() {
             displayValues(data.about.values);
         }
 
-        if (page === "services") {
-            displayServices(data.services.civil, "civil-services");
-            displayServices(data.services.software, "software-services");
+        if (page === "service") {
+            displayServices(data.services);
         }
 
     } catch (error) {
         console.error("Page data loading error:", error);
-        displayLoadingError();
+        displayLoadingError(page);
     }
 }
 
-/* 5. DISPLAY ABOUT PAGE VALUES */
+/*Display company values */
 
 function displayValues(values) {
     const container = document.querySelector("#values-container");
 
-    if (!container) return;
-
-    if (!Array.isArray(values) || values.length === 0) {
-        container.innerHTML =
-            '<p class="error-message">No values are currently available.</p>';
+    if (!container) {
+        console.warn("Values container not found.");
         return;
     }
 
-    const fragment = document.createDocumentFragment();
+    container.innerHTML = "";
 
-    values.forEach((value, index) => {
+    values.forEach((value) => {
         const article = document.createElement("article");
         article.classList.add("value-card");
-
-        const number = document.createElement("span");
-        number.classList.add("eyebrow");
-        number.textContent = `CORE VALUE 0${index + 1}`;
 
         const heading = document.createElement("h3");
         heading.textContent = value.title;
 
-        const description = document.createElement("p");
-        description.textContent = value.description;
+        const paragraph = document.createElement("p");
+        paragraph.textContent = value.description;
 
-        article.append(number, heading, description);
-        fragment.append(article);
+        article.append(heading, paragraph);
+        container.appendChild(article);
     });
-
-    container.replaceChildren(fragment);
 }
 
-/* 6. DISPLAY SERVICES */
+/* Display services */
 
-function displayServices(services, containerId) {
-    const container = document.getElementById(containerId);
+function displayServices(services) {
+    displayServiceCategory(
+        services.civil,
+        "#civil-services"
+    );
 
-    if (!container) return;
+    displayServiceCategory(
+        services.software,
+        "#software-services"
+    );
+}
 
-    if (!Array.isArray(services) || services.length === 0) {
-        container.innerHTML =
-            '<p class="error-message">No services are currently available.</p>';
+/* Display service category */
+
+function displayServiceCategory(services, selector) {
+    const container = document.querySelector(selector);
+
+    if (!container) {
+        console.warn(`Container not found: ${selector}`);
         return;
     }
 
-    const fragment = document.createDocumentFragment();
+    container.innerHTML = "";
 
-    services.forEach(service => {
+    services.forEach((service) => {
         const article = document.createElement("article");
         article.classList.add("service-card");
 
-        const image = document.createElement("img");
-        image.src = service.image;
-        image.alt = service.alt;
-        image.loading = "lazy";
-        image.width = 600;
-        image.height = 400;
+        // Service image
+        if (service.image) {
+            const image = document.createElement("img");
 
-        image.addEventListener("error", () => {
-            image.hidden = true;
-        }, { once: true });
+            image.src = service.image;
+            image.alt = service.alt || service.title;
+            image.loading = "lazy";
 
-        const content = document.createElement("div");
-        content.classList.add("service-card-content");
+            article.appendChild(image);
+        }
 
+        // Service title
         const heading = document.createElement("h3");
         heading.textContent = service.title;
 
-        const description = document.createElement("p");
-        description.textContent = service.description;
+        // Service description
+        const paragraph = document.createElement("p");
+        paragraph.textContent = service.description;
 
-        const featureList = document.createElement("ul");
+        article.append(heading, paragraph);
 
-        service.features.forEach(feature => {
-            const item = document.createElement("li");
-            item.textContent = feature;
-            featureList.append(item);
-        });
+        // Service features
+        if (Array.isArray(service.features)) {
+            const featureList = document.createElement("ul");
 
-        const link = document.createElement("a");
-        link.classList.add("service-link");
-        link.href = `index.html#contact`;
-        link.textContent = "Discuss This Service →";
-        link.setAttribute(
-            "aria-label",
-            `Contact ICE about ${service.title}`
-        );
+            service.features.forEach((feature) => {
+                const item = document.createElement("li");
+                item.textContent = feature;
+                featureList.appendChild(item);
+            });
 
-        content.append(
-            heading,
-            description,
-            featureList,
-            link
-        );
+            article.appendChild(featureList);
+        }
 
-        article.append(image, content);
-        fragment.append(article);
+        container.appendChild(article);
     });
-
-    container.replaceChildren(fragment);
 }
 
-/* 7. DISPLAY LOADING ERRORS */
+/* Display loading error */
 
-function displayLoadingError() {
-    const containers = [
-        "#values-container",
-        "#civil-services",
-        "#software-services"
-    ];
+function displayLoadingError(page) {
+    let containers = [];
 
-    containers.forEach(selector => {
-        const container = document.querySelector(selector);
+    if (page === "about") {
+        containers = [
+            document.querySelector("#values-container")
+        ];
+    }
 
+    if (page === "service") {
+        containers = [
+            document.querySelector("#civil-services"),
+            document.querySelector("#software-services")
+        ];
+    }
+
+    containers.forEach((container) => {
         if (container) {
-            const message = document.createElement("p");
-            message.classList.add("error-message");
-            message.textContent =
-                "We are unable to load this content at the moment. Please try again later.";
-
-            container.replaceChildren(message);
+            container.textContent =
+                "Unable to load content. Please try again later.";
         }
     });
 }
 
-initializeContactForm();
-
-/* Contact form validation */
+/* Contact form */
 
 function initializeContactForm() {
-    const form = document.querySelector("#contact-form");
-    const status = document.querySelector("#form-status");
+    const contactForm = document.querySelector("#contact-form");
+    const formStatus = document.querySelector("#form-status");
 
-    if (!form || !status) return;
+    if (!contactForm) return;
 
-    form.addEventListener("submit", (event) => {
-        if (!form.checkValidity()) {
+    contactForm.addEventListener("submit", (event) => {
+        if (!contactForm.checkValidity()) {
             event.preventDefault();
-            form.reportValidity();
+            contactForm.reportValidity();
+
+            if (formStatus) {
+                formStatus.textContent =
+                    "Please complete all required fields correctly.";
+            }
+
             return;
         }
 
-        status.textContent =
-            "Your inquiry is being prepared for submission.";
-
-        status.classList.add("success-message");
+        if (formStatus) {
+            formStatus.textContent =
+                "Your form is being submitted...";
+        }
     });
 }
