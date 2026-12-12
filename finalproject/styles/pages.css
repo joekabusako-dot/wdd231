@@ -1,3 +1,6 @@
+CSS
+/* Iviti Construction & Engineering */
+
 /* 1. Variables */
 
 :root {
@@ -14,6 +17,15 @@
     --section-spacing: 90px;
     --border-radius: 10px;
     --transition: 0.3s ease;
+    --shadow-color: #0000001F;
+    --overlay-start: #142638F0;
+    --overlay-end: #142638AD;
+    --white-soft: #FFFFFFE6;
+    --accent-soft: #F5EBD6;
+    --image-bg: #E8EDF1;
+    --line-color: #FFFFFF33;
+    --focus-ring: #D6A34426;
+    --placeholder-color: #98A3AD;
 }
 
 /* 2. Base */
@@ -101,11 +113,10 @@ p {
     position: sticky;
     top: 0;
     z-index: 1000;
-    width: 100%;
     margin-bottom: 0.5rem;
     color: var(--white-color);
     background-color: var(--primary-color);
-    box-shadow: 0 3px 12px #0000001F;
+    box-shadow: 0 3px 12px var(--shadow-color);
 }
 
 .site-header .header-container {
@@ -124,7 +135,6 @@ p {
     display: flex;
     align-items: center;
     gap: 12px;
-    min-width: 0;
     font-size: 1.1rem;
     font-weight: 700;
 }
@@ -171,7 +181,7 @@ p {
     display: none;
     padding: 8px;
     color: var(--white-color);
-    background: transparent;
+    background: none;
     border: none;
     font-size: 2rem;
     cursor: pointer;
@@ -203,14 +213,14 @@ p {
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: linear-gradient(90deg, #142638F0, #142638AD);
+    background: linear-gradient(90deg, var(--overlay-start), var(--overlay-end));
 }
 
 /*.about-hero,
 .contact-hero {
     background-image: url("../images/about/about-hero.webp");
 }
-
+ 
 .services-hero {
     background-image: url("../images/services/services-hero.webp");
 }*/
@@ -230,7 +240,7 @@ p {
 .hero-content p {
     max-width: 620px;
     margin-bottom: 32px;
-    color: #FFFFFFE6;
+    color: var(--white-soft);
     font-size: 1.1rem;
 }
 
@@ -250,12 +260,6 @@ p {
 .expertise-card p,
 .contact-form-wrapper>p {
     color: var(--muted-color);
-}
-
-.overview-section,
-.introduction-section,
-.process-section {
-    background-color: var(--white-color);
 }
 
 .story-section,
@@ -356,7 +360,7 @@ p {
 
 .expertise-card:hover {
     border-color: var(--secondary-color);
-    box-shadow: 0 12px 30px #14263814;
+    box-shadow: 0 12px 30px var(--shadow-color);
 }
 
 .expertise-icon {
@@ -369,7 +373,7 @@ p {
     width: 55px;
     height: 55px;
     margin-bottom: 25px;
-    background-color: #F5EBD6;
+    background-color: var(--accent-soft);
 }
 
 .expertise-card h3 {
@@ -424,14 +428,13 @@ p {
 
 .service-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 12px 28px #1426381A;
+    box-shadow: 0 12px 28px var(--shadow-color);
 }
 
 .service-card img {
     width: 100%;
     height: 210px;
     object-fit: cover;
-    background-color: #E8EDF1;
 }
 
 .service-card-content {
@@ -513,7 +516,7 @@ p {
 
 .commitment-content p {
     margin-bottom: 30px;
-    color: #FFFFFFD9;
+    color: var(--white-soft);
 }
 
 /* 10. Chargement et erreurs */
@@ -532,7 +535,6 @@ p {
 
 .contact-intro {
     text-align: center;
-    background-color: var(--white-color);
 }
 
 .contact-layout {
@@ -590,7 +592,7 @@ p {
 .contact-note {
     margin-top: 40px;
     padding: 22px;
-    border: 1px solid #FFFFFF33;
+    border: 1px solid var(--line-color);
     border-radius: var(--border-radius);
 }
 
@@ -663,12 +665,12 @@ p {
 .form-group textarea:focus {
     outline: none;
     border-color: var(--secondary-color);
-    box-shadow: 0 0 0 3px #D6A34426;
+    box-shadow: 0 0 0 3px var(--focus-ring);
 }
 
 .form-group input::placeholder,
 .form-group textarea::placeholder {
-    color: #98A3AD;
+    color: var(--placeholder-color);
 }
 
 .checkbox-group {
@@ -788,7 +790,7 @@ p {
 
 .site-footer .footer-bottom {
     padding: 20px 4%;
-    border-top: 1px solid #FFFFFF33;
+    border-top: 1px solid var(--line-color);
     text-align: center;
 }
 
@@ -856,7 +858,7 @@ p {
         width: 100%;
         padding: 15px 4%;
         background-color: var(--primary-color);
-        box-shadow: 0 5px 10px #00000026;
+        box-shadow: 0 5px 10px var(--shadow-color);
     }
 
     .site-header .main-navigation.open {
@@ -871,7 +873,7 @@ p {
 
     .site-header .main-navigation a {
         padding: 13px 10px;
-        border-bottom: 1px solid #FFFFFF1F;
+        border-bottom: 1px solid var(--line-color);
     }
 
     .site-header .main-navigation a.active {
@@ -988,12 +990,11 @@ p {
 
 /* 14. Mouvement réduit */
 @media (prefers-reduced-motion: reduce) {
+    :root {
+        --transition: 0s;
+    }
 
-    *,
-    *::before,
-    *::after {
+    html {
         scroll-behavior: auto;
-        transition-duration: 0.01ms;
-        animation-duration: 0.01ms;
     }
 }
